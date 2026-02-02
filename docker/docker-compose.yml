@@ -1,0 +1,13 @@
+services:
+  redis:
+    image: redis:7.2
+    container_name: redis_server
+    restart: always
+    ports:
+      - "6379:6379"          # host:container
+  mongodb:
+    image: mongo:8.0
+    container_name: mongodb_server
+    restart: always
+    ports:
+      - "27017:27017"

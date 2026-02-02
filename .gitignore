@@ -1,0 +1,88 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caches and IDE settings
+.idea/*
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+develop-eggs/
+.eggs/
+parts/
+var/
+sdist/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Unit test / coverage reports
+.coverage
+.coverage.*
+.cache/
+.nox/
+.tox/
+.pytest_cache/
+htmlcov/
+coverage.xml
+
+# Type checkers / linters
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+.pylint.d/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.orig
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Environment & secrets
+.env
+.env.*
+*.env
+.python-version
+accounts.json
+
+# Redis / data dumps
+*.rdb
+*.dump
+
+# Selenium/WebDrivers
+*.crdownload
+selenium-screenshots/
+
+# Frontend/node (if any)
+node_modules/
+
+# Local tool caches
+.sentry-native/
+
+.idea/
+.vscode/
